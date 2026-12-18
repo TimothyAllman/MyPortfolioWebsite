@@ -26,11 +26,11 @@ project:
         - file: Blog/ComponentizeTheFrontend/index.md
         - file: Blog/PythonPackaging/index.md
         - file: Blog/MusingsOnInteroperability/index.md
-    - title: Math   Finance
-      children:
-        - file: MathFinance/Notes0/index.md
-        - file: MathFinance/Notes1/index.md
-        - file: MathFinance/Notes2/index.md
+    # - title: Math   Finance
+    #   children:
+    #     - file: MathFinance/Notes0/index.md
+    #     - file: MathFinance/Notes1/index.md
+    #     - file: MathFinance/Notes2/index.md
     
 site:
   template: book-theme
