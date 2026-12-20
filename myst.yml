@@ -20,12 +20,12 @@ project:
     - title: Blog
       children:
         - file: Blog/ACodeHaiku/index.md
-        - file: Blog/GitExplanation/index.md
-        - file: Blog/ProcessFlowRules/index.md
-        - file: Blog/WhatYouNeedToBuildAnApplication/index.md
-        - file: Blog/ComponentizeTheFrontend/index.md
+        # - file: Blog/GitExplanation/index.md
+        # - file: Blog/ProcessFlowRules/index.md
+        # - file: Blog/WhatYouNeedToBuildAnApplication/index.md
+        # - file: Blog/ComponentizeTheFrontend/index.md
         - file: Blog/PythonPackaging/index.md
-        - file: Blog/MusingsOnInteroperability/index.md
+        # - file: Blog/MusingsOnInteroperability/index.md
     # - title: Math   Finance
     #   children:
     #     - file: MathFinance/Notes0/index.md
